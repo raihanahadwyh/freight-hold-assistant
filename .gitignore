@@ -1,0 +1,54 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- project data: NEVER commit (PDPA) ---
+data/
+exports/
+company_files/
+var/
+index/
+vault/
+token_vault/
+vector_store/
+embeddings/
+*.eml
+*.pdf
+*.xlsx
+*.xls
+*.tar
+*.db
+*.sqlite
+*.sqlite3
+*.npy
+*.joblib
+freight-forwarder-image.tar
+
+# --- logs: only the masked run log is published ---
+logs/*
+!logs/.gitkeep
+!logs/masked_run_log.jsonl
+logs/raw/
+
+# --- evaluation: only masked summaries are published ---
+evaluation/results/*
+!evaluation/results/*.md
+!evaluation/results/*summary*.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db

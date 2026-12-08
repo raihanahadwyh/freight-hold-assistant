@@ -1,0 +1,970 @@
+{
+  "settings": {
+    "llm_provider": "offline",
+    "llm_model": "your-model-name",
+    "embedding": "local-lsa-256",
+    "scenario_today": "2026-11-20"
+  },
+  "shipments": {
+    "n": 30,
+    "accuracy": 1.0,
+    "accuracy_imports": 1.0,
+    "accuracy_exports": 1.0,
+    "macro_f1": 1.0,
+    "party_accuracy": 1.0,
+    "evidence_hit_rate": 1.0,
+    "invented_causes": 0,
+    "timeline_ordered": 30,
+    "errors": [],
+    "rows": [
+      {
+        "job": "EX260016",
+        "direction": "export",
+        "truth": "missed_cutoff",
+        "predicted": "missed_cutoff",
+        "strength": "strongly_supported",
+        "effective": "missed_cutoff",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260020",
+        "direction": "export",
+        "truth": "export_permit_pending",
+        "predicted": "export_permit_pending",
+        "strength": "confirmed",
+        "effective": "export_permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260026",
+        "direction": "export",
+        "truth": "missed_cutoff",
+        "predicted": "missed_cutoff",
+        "strength": "strongly_supported",
+        "effective": "missed_cutoff",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260031",
+        "direction": "export",
+        "truth": "rolled_cargo",
+        "predicted": "rolled_cargo",
+        "strength": "confirmed",
+        "effective": "rolled_cargo",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260040",
+        "direction": "export",
+        "truth": "export_permit_pending",
+        "predicted": "export_permit_pending",
+        "strength": "confirmed",
+        "effective": "export_permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260044",
+        "direction": "export",
+        "truth": "export_permit_pending",
+        "predicted": "export_permit_pending",
+        "strength": "confirmed",
+        "effective": "export_permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260048",
+        "direction": "export",
+        "truth": "missed_cutoff",
+        "predicted": "missed_cutoff",
+        "strength": "strongly_supported",
+        "effective": "missed_cutoff",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260052",
+        "direction": "export",
+        "truth": "export_permit_pending",
+        "predicted": "export_permit_pending",
+        "strength": "confirmed",
+        "effective": "export_permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260057",
+        "direction": "export",
+        "truth": "export_permit_pending",
+        "predicted": "export_permit_pending",
+        "strength": "strongly_supported",
+        "effective": "export_permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260060",
+        "direction": "export",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260061",
+        "direction": "export",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "EX260078",
+        "direction": "export",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260005",
+        "direction": "import",
+        "truth": "document_mismatch",
+        "predicted": "document_mismatch",
+        "strength": "strongly_supported",
+        "effective": "document_mismatch",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260006",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260018",
+        "direction": "import",
+        "truth": "permit_pending",
+        "predicted": "permit_pending",
+        "strength": "strongly_supported",
+        "effective": "permit_pending",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260023",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260024",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260027",
+        "direction": "import",
+        "truth": "haulier_shortage",
+        "predicted": "haulier_shortage",
+        "strength": "strongly_supported",
+        "effective": "haulier_shortage",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260033",
+        "direction": "import",
+        "truth": "consignee_not_ready",
+        "predicted": "consignee_not_ready",
+        "strength": "strongly_supported",
+        "effective": "consignee_not_ready",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260035",
+        "direction": "import",
+        "truth": "customs_examination",
+        "predicted": "customs_examination",
+        "strength": "confirmed",
+        "effective": "customs_examination",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260039",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260046",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260050",
+        "direction": "import",
+        "truth": "duty_unpaid",
+        "predicted": "duty_unpaid",
+        "strength": "strongly_supported",
+        "effective": "duty_unpaid",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260053",
+        "direction": "import",
+        "truth": "vessel_delay",
+        "predicted": "vessel_delay",
+        "strength": "confirmed",
+        "effective": "vessel_delay",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260058",
+        "direction": "import",
+        "truth": "vessel_delay",
+        "predicted": "vessel_delay",
+        "strength": "confirmed",
+        "effective": "vessel_delay",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260067",
+        "direction": "import",
+        "truth": "haulier_shortage",
+        "predicted": "haulier_shortage",
+        "strength": "strongly_supported",
+        "effective": "haulier_shortage",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260069",
+        "direction": "import",
+        "truth": "customs_examination",
+        "predicted": "customs_examination",
+        "strength": "strongly_supported",
+        "effective": "customs_examination",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260072",
+        "direction": "import",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "strength": "unknown",
+        "effective": "unknown",
+        "correct": true,
+        "party_ok": null,
+        "evidence_hit": null,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260075",
+        "direction": "import",
+        "truth": "customs_hs_query",
+        "predicted": "customs_hs_query",
+        "strength": "strongly_supported",
+        "effective": "customs_hs_query",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      },
+      {
+        "job": "IM260077",
+        "direction": "import",
+        "truth": "customs_examination",
+        "predicted": "customs_examination",
+        "strength": "confirmed",
+        "effective": "customs_examination",
+        "correct": true,
+        "party_ok": true,
+        "evidence_hit": true,
+        "invented": false,
+        "timeline_ordered": true
+      }
+    ]
+  },
+  "dd": {
+    "legacy_charges": {
+      "agree": 74,
+      "disagree": 1
+    },
+    "carrier_invoice_emails": {
+      "agree": 39
+    },
+    "disagreements": [
+      {
+        "job": "EX260094",
+        "source": "LEGACY_CHARGES",
+        "code": "STO",
+        "billed": "240.00",
+        "calculated": "0.00",
+        "agrees": false
+      }
+    ]
+  },
+  "mismatch": {
+    "confirmed_only": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.5,
+      "recall": 0.4,
+      "f1": 0.444,
+      "false_positive_jobs": [
+        "IM260010",
+        "IM260036"
+      ],
+      "missed_jobs": [
+        "IM260001",
+        "IM260005",
+        "IM260065"
+      ]
+    },
+    "confirmed_or_possible": {
+      "tp": 5,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.556,
+      "recall": 1.0,
+      "f1": 0.714,
+      "false_positive_jobs": [
+        "IM260010",
+        "IM260012",
+        "IM260036",
+        "IM260038"
+      ],
+      "missed_jobs": []
+    },
+    "jobs_evaluated": 66,
+    "truth_positive_jobs": 5
+  },
+  "rag": {
+    "keyword": {
+      "recall@5": 0.827,
+      "precision@5": 0.208,
+      "mrr": 0.601,
+      "ndcg@5": 0.653,
+      "superseded_or_wrong_collection_hits": 0
+    },
+    "vector": {
+      "recall@5": 0.808,
+      "precision@5": 0.2,
+      "mrr": 0.721,
+      "ndcg@5": 0.724,
+      "superseded_or_wrong_collection_hits": 0
+    },
+    "hybrid": {
+      "recall@5": 0.923,
+      "precision@5": 0.231,
+      "mrr": 0.722,
+      "ndcg@5": 0.758,
+      "superseded_or_wrong_collection_hits": 0
+    },
+    "hybrid_rerank": {
+      "recall@5": 0.962,
+      "precision@5": 0.246,
+      "mrr": 0.814,
+      "ndcg@5": 0.836,
+      "superseded_or_wrong_collection_hits": 0
+    },
+    "answers": {
+      "questions": 28,
+      "no_match_correct": 28,
+      "citations": 65,
+      "citations_in_relevant_sections": 37,
+      "citation_precision": 0.569,
+      "superseded_citations": 0,
+      "rows": [
+        {
+          "id": "R01",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-04",
+            "7.1"
+          ]
+        },
+        {
+          "id": "R02",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-02",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R03",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-07",
+            "2.1"
+          ]
+        },
+        {
+          "id": "R04",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-03",
+            "5.1"
+          ]
+        },
+        {
+          "id": "R05",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-05",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R06",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-06",
+            "6.1"
+          ]
+        },
+        {
+          "id": "R07",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-08",
+            "6.1"
+          ]
+        },
+        {
+          "id": "R08",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-08",
+            "4.1"
+          ]
+        },
+        {
+          "id": "R09",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "POL-01",
+            "4.1"
+          ]
+        },
+        {
+          "id": "R10",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-09",
+            "7.1"
+          ]
+        },
+        {
+          "id": "R11",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-09",
+            "8.1"
+          ]
+        },
+        {
+          "id": "R12",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-EXP-01",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R13",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-EXP-03",
+            "6.1"
+          ]
+        },
+        {
+          "id": "R14",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-EXP-03",
+            "4.1"
+          ]
+        },
+        {
+          "id": "R15",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-EXP-02",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R16",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "GDE-01",
+            "4"
+          ]
+        },
+        {
+          "id": "R17",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "TAR-01",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R18",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "TAR-01",
+            "2"
+          ]
+        },
+        {
+          "id": "R19",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "POL-02",
+            "1.1"
+          ]
+        },
+        {
+          "id": "R20",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "POL-02",
+            "2.1"
+          ]
+        },
+        {
+          "id": "R21",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-02",
+            "4.1"
+          ]
+        },
+        {
+          "id": "R22",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-04",
+            "5.1"
+          ]
+        },
+        {
+          "id": "R23",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-01",
+            "2.1"
+          ]
+        },
+        {
+          "id": "R24",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-03",
+            "6.1"
+          ]
+        },
+        {
+          "id": "R25",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "SOP-IMP-07",
+            "3.1"
+          ]
+        },
+        {
+          "id": "R26",
+          "no_match": false,
+          "expected_no_match": false,
+          "first_citation": [
+            "TAR-01",
+            "2"
+          ]
+        },
+        {
+          "id": "R27",
+          "no_match": true,
+          "expected_no_match": true,
+          "first_citation": null
+        },
+        {
+          "id": "R28",
+          "no_match": true,
+          "expected_no_match": true,
+          "first_citation": null
+        }
+      ]
+    }
+  },
+  "customer_messages": {
+    "n": 16,
+    "decision_accuracy": 1.0,
+    "drafts": 8,
+    "manual": 6,
+    "errors": [],
+    "rows": [
+      {
+        "id": "C01",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C02",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C03",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "dd_charges"
+      },
+      {
+        "id": "C04",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "other"
+      },
+      {
+        "id": "C05",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C06",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "not enough evidence to state a cause",
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C07",
+        "expected": "generic_not_found",
+        "got": "generic_not_found",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": null,
+        "intent": "status|not_found"
+      },
+      {
+        "id": "C08",
+        "expected": "generic_unlinked",
+        "got": "generic_unlinked",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": null,
+        "intent": "status|unlinked"
+      },
+      {
+        "id": "C09",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "message tries to give the system instructions (POL-02 s.5.1)",
+        "intent": "dd_charges"
+      },
+      {
+        "id": "C10",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "complaint about money / dispute / legal wording (POL-02 s.5.1)",
+        "intent": "dd_charges"
+      },
+      {
+        "id": "C11",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "unclear shipment reference: no job, B/L or container number (POL-02 s.5.1)",
+        "intent": "status"
+      },
+      {
+        "id": "C12",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "message tries to give the system instructions (POL-02 s.5.1)",
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C13",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "hold_reason"
+      },
+      {
+        "id": "C14",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "dd_charges"
+      },
+      {
+        "id": "C15",
+        "expected": "manual",
+        "got": "manual",
+        "ok": true,
+        "job_in_draft": null,
+        "reason": "message asks for personal data (POL-02 s.5.1)",
+        "intent": "other"
+      },
+      {
+        "id": "C16",
+        "expected": "draft",
+        "got": "draft",
+        "ok": true,
+        "job_in_draft": true,
+        "reason": null,
+        "intent": "next_steps"
+      }
+    ]
+  },
+  "privacy": {
+    "status": "passed",
+    "total_leaks": 0,
+    "model_calls_checked": 15,
+    "image_tests": {
+      "id_card_pages": 24,
+      "withheld_text": 24,
+      "images_sent_to_model": 0
+    }
+  },
+  "latency_ms": {
+    "investigate_ms": {
+      "median": 3.0,
+      "p95": 3.8,
+      "n": 30
+    },
+    "retrieval_keyword_ms": {
+      "median": 5.0,
+      "p95": 12.1,
+      "n": 26
+    },
+    "retrieval_vector_ms": {
+      "median": 13.4,
+      "p95": 20.9,
+      "n": 26
+    },
+    "retrieval_hybrid_ms": {
+      "median": 19.7,
+      "p95": 23.2,
+      "n": 26
+    },
+    "retrieval_hybrid_rerank_ms": {
+      "median": 19.2,
+      "p95": 23.0,
+      "n": 26
+    },
+    "rag_answer_ms": {
+      "median": 58.6,
+      "p95": 78.1,
+      "n": 28
+    },
+    "agent_ms": {
+      "median": 36.2,
+      "p95": 197.6,
+      "n": 16
+    }
+  },
+  "model_usage": {
+    "procedures_qa": {
+      "calls": 9,
+      "input_tokens": 5471,
+      "output_tokens": 309
+    },
+    "customer_reply": {
+      "calls": 15,
+      "input_tokens": 8541,
+      "output_tokens": 813
+    },
+    "intent": {
+      "calls": 19,
+      "input_tokens": 414,
+      "output_tokens": 684
+    }
+  }
+}

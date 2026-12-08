@@ -1,0 +1,27 @@
+{
+  "staff_load": {
+    "users": 20,
+    "seconds": 20,
+    "requests": 735,
+    "rps": 36.8,
+    "median_ms": 377.7,
+    "p95_ms": 957.7,
+    "status_codes": {
+      "200": 735
+    }
+  },
+  "customer_burst": {
+    "updates_sent": 60,
+    "tickets_created": 60,
+    "still_unprocessed": 0,
+    "duplicates": 0,
+    "lost": 0
+  },
+  "degradation": {
+    "rag_mode_when_model_down": "extractive",
+    "rag_has_citations": true,
+    "rag_ms": 3032,
+    "ticket_status_when_model_down": "PENDING_REVIEW",
+    "agent_ms": 1619
+  }
+}

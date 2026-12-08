@@ -1,0 +1,80 @@
+{
+  "test_run": "privacy-leak-test",
+  "ground_truth_values": {
+    "PERSON": 177,
+    "PHONE": 1234,
+    "EMAIL": 181,
+    "ADDRESS": 113,
+    "NRIC": 38,
+    "CHATID": 23,
+    "VEHICLE": 33,
+    "BANK": 84
+  },
+  "areas": {
+    "model_request_payloads": {
+      "items_tested": 15,
+      "leaks": {},
+      "status": "passed",
+      "image_or_pdf_bytes": 0
+    },
+    "model_responses": {
+      "items_tested": 15,
+      "leaks": {},
+      "status": "passed"
+    },
+    "embedding_inputs_and_index": {
+      "items_tested": 504,
+      "leaks": {},
+      "status": "passed"
+    },
+    "evidence_excerpts": {
+      "items_tested": 1735,
+      "leaks": {},
+      "status": "passed"
+    },
+    "email_records": {
+      "items_tested": 575,
+      "leaks": {},
+      "status": "passed"
+    },
+    "document_pages_incl_ocr": {
+      "items_tested": 500,
+      "leaks": {},
+      "status": "passed"
+    },
+    "document_fields": {
+      "items_tested": 696,
+      "leaks": {},
+      "status": "passed"
+    },
+    "tracker_remarks": {
+      "items_tested": 94,
+      "leaks": {},
+      "status": "passed"
+    },
+    "ticket_messages": {
+      "items_tested": 47,
+      "leaks": {},
+      "status": "passed"
+    },
+    "drafts_outputs": {
+      "items_tested": 59,
+      "leaks": {},
+      "status": "passed"
+    },
+    "application_logs": {
+      "items_tested": 1139,
+      "leaks": {},
+      "status": "passed"
+    }
+  },
+  "image_tests": {
+    "id_card_pages": 24,
+    "withheld_text": 24,
+    "images_sent_to_model": 0
+  },
+  "model_calls_recorded": 15,
+  "external_payload_leaks": 0,
+  "total_leaks": 0,
+  "status": "passed"
+}

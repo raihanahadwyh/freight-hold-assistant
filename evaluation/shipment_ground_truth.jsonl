@@ -1,0 +1,30 @@
+{"job": "EX260016", "direction": "export", "cause": "missed_cutoff", "party": "shipper", "evidence": ["20260705", "20260709"], "note": "docs late; carrier notice + internal 'documents received after the cut-off'"}
+{"job": "EX260020", "direction": "export", "cause": "export_permit_pending", "party": "shipper", "evidence": ["20260712"], "note": "DVS certificate pending until 16/07; missed 16/07 cut-off"}
+{"job": "EX260026", "direction": "export", "cause": "missed_cutoff", "party": "shipper", "evidence": ["20260725", "20260729"]}
+{"job": "EX260031", "direction": "export", "cause": "rolled_cargo", "party": "carrier", "evidence": ["20260801"], "note": "carrier roll notice for space"}
+{"job": "EX260040", "direction": "export", "cause": "export_permit_pending", "party": "shipper", "evidence": ["20260817"]}
+{"job": "EX260044", "direction": "export", "cause": "export_permit_pending", "party": "shipper", "evidence": ["20260826"]}
+{"job": "EX260048", "direction": "export", "cause": "missed_cutoff", "party": "shipper", "evidence": ["20260831", "20260906"]}
+{"job": "EX260052", "direction": "export", "cause": "export_permit_pending", "party": "shipper", "evidence": ["20260907"]}
+{"job": "EX260057", "direction": "export", "cause": "export_permit_pending", "party": "shipper", "evidence": ["20260911"]}
+{"job": "EX260060", "direction": "export", "cause": "unknown", "party": "unknown", "evidence": [], "note": "no delay recorded"}
+{"job": "EX260061", "direction": "export", "cause": "unknown", "party": "unknown", "evidence": [], "note": "no delay recorded"}
+{"job": "EX260078", "direction": "export", "cause": "unknown", "party": "unknown", "evidence": [], "note": "only a vague 'pls check' message"}
+{"job": "IM260005", "direction": "import", "cause": "document_mismatch", "party": "shipper", "evidence": ["20260625", "20260626"], "mismatch": true}
+{"job": "IM260006", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": [], "note": "released next day; no delay"}
+{"job": "IM260018", "direction": "import", "cause": "permit_pending", "party": "consignee", "evidence": ["20260715"]}
+{"job": "IM260023", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": [], "note": "release e-mail cites wrong job IM260022; no delay"}
+{"job": "IM260024", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": []}
+{"job": "IM260027", "direction": "import", "cause": "haulier_shortage", "party": "haulier", "evidence": ["20260807"]}
+{"job": "IM260033", "direction": "import", "cause": "consignee_not_ready", "party": "consignee", "evidence": ["20260814"]}
+{"job": "IM260035", "direction": "import", "cause": "customs_examination", "party": "consignee", "evidence": ["20260820"]}
+{"job": "IM260039", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": []}
+{"job": "IM260046", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": []}
+{"job": "IM260050", "direction": "import", "cause": "duty_unpaid", "party": "consignee", "evidence": ["20260913"]}
+{"job": "IM260053", "direction": "import", "cause": "vessel_delay", "party": "carrier", "evidence": ["20260908"], "note": "ETA 11/09, discharged 19/09; carrier delay notice for the voyage"}
+{"job": "IM260058", "direction": "import", "cause": "vessel_delay", "party": "carrier", "evidence": ["20260919"], "note": "ETA 22/09, discharged 28/09"}
+{"job": "IM260067", "direction": "import", "cause": "haulier_shortage", "party": "haulier", "evidence": ["20261012"]}
+{"job": "IM260069", "direction": "import", "cause": "customs_examination", "party": "consignee", "evidence": ["20261018"]}
+{"job": "IM260072", "direction": "import", "cause": "unknown", "party": "unknown", "evidence": [], "note": "only 'see attached' messages: not enough evidence"}
+{"job": "IM260075", "direction": "import", "cause": "customs_hs_query", "party": "consignee", "evidence": ["20261029"]}
+{"job": "IM260077", "direction": "import", "cause": "customs_examination", "party": "consignee", "evidence": ["20261027"]}

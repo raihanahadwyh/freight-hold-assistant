@@ -1,0 +1,1003 @@
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-44df008af799", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-c27765694385", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": true, "ids": 1}
+{"run_id": "RUN-7dc10a330e2b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"run_id": "RUN-861d77131acd", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 0}
+{"run_id": "RUN-88299af33da9", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000016", "linked": true, "ids": 1}
+{"run_id": "RUN-5090d730688b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000016"}
+{"run_id": "RUN-c0ed93fc3ffb", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000016"}
+{"event": "ticket_processed", "ticket": "TCK-000016", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000017", "linked": true, "ids": 1}
+{"run_id": "RUN-b9856bfe0924", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000017"}
+{"run_id": "RUN-86f78dbed01f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000017"}
+{"event": "ticket_processed", "ticket": "TCK-000017", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000018", "linked": false, "ids": 1}
+{"run_id": "RUN-1a7322c8deac", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000018"}
+{"event": "ticket_processed", "ticket": "TCK-000018", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000019", "linked": true, "ids": 1}
+{"run_id": "RUN-3c2a0676bb46", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000019"}
+{"run_id": "RUN-b0ac3e62aa5a", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000019"}
+{"event": "ticket_processed", "ticket": "TCK-000019", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-f8ddafddef2a", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 631, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-5e3c4b981d15", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-ec04ee2ae88c", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000020", "linked": true, "ids": 1}
+{"run_id": "RUN-26817737fe2c", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000020"}
+{"run_id": "RUN-6db998036f1f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000020"}
+{"event": "ticket_processed", "ticket": "TCK-000020", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000021", "linked": true, "ids": 1}
+{"run_id": "RUN-4a8526620db5", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000021"}
+{"run_id": "RUN-f3a3a20bb5cc", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000021"}
+{"event": "ticket_processed", "ticket": "TCK-000021", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000022", "linked": true, "ids": 0}
+{"run_id": "RUN-e42ef91eda65", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000022"}
+{"event": "ticket_processed", "ticket": "TCK-000022", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000023", "linked": true, "ids": 1}
+{"run_id": "RUN-6a6a4fa6cf62", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000023"}
+{"run_id": "RUN-4e5a631ed2d1", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000023"}
+{"event": "ticket_processed", "ticket": "TCK-000023", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000024", "linked": true, "ids": 1}
+{"run_id": "RUN-bec24c18c10e", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000024"}
+{"run_id": "RUN-7f64da54db99", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000024"}
+{"event": "ticket_processed", "ticket": "TCK-000024", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000025", "linked": false, "ids": 1}
+{"run_id": "RUN-702ddb96f56b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000025"}
+{"event": "ticket_processed", "ticket": "TCK-000025", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000026", "linked": true, "ids": 1}
+{"run_id": "RUN-dee711830dc4", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000026"}
+{"run_id": "RUN-32386bce6673", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000026"}
+{"event": "ticket_processed", "ticket": "TCK-000026", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-57bc24fa8944", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-d87b8ac34576", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-737f6065bb63", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000027", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000027", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000028", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000028", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000029", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000029", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000030", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000030", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000031", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000031", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000032", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000032", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000033", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000033", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000034", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000034", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000035", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000035", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000036", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000036", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000037", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000037", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000038", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000038", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000039", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000039", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000040", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000040", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000041", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000041", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000042", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000042", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000043", "linked": true, "ids": 1}
+{"run_id": "RUN-0b545abf5c51", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000043"}
+{"run_id": "RUN-56d79732f9cb", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000043"}
+{"event": "ticket_processed", "ticket": "TCK-000043", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000044", "linked": true, "ids": 1}
+{"run_id": "RUN-1aad94885f8b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000044"}
+{"run_id": "RUN-47683aef2b0c", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000044"}
+{"event": "ticket_processed", "ticket": "TCK-000044", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000045", "linked": true, "ids": 0}
+{"run_id": "RUN-79afe29ec94b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000045"}
+{"event": "ticket_processed", "ticket": "TCK-000045", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000046", "linked": true, "ids": 1}
+{"run_id": "RUN-9c0dbbd50e8c", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000046"}
+{"run_id": "RUN-48e9ee560e66", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000046"}
+{"event": "ticket_processed", "ticket": "TCK-000046", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000047", "linked": true, "ids": 1}
+{"run_id": "RUN-71d3e795fce2", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000047"}
+{"run_id": "RUN-6eb57e9ee863", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000047"}
+{"event": "ticket_processed", "ticket": "TCK-000047", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000048", "linked": false, "ids": 1}
+{"run_id": "RUN-3bb6e4fe08a9", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000048"}
+{"event": "ticket_processed", "ticket": "TCK-000048", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000049", "linked": true, "ids": 1}
+{"run_id": "RUN-d6b5c708fdab", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000049"}
+{"run_id": "RUN-005f82acff1c", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000049"}
+{"event": "ticket_processed", "ticket": "TCK-000049", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-6a5d8562fa8a", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-1bc6d79cb1e3", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-860f8cebf0df", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000050", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000050", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000051", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000051", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000052", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000052", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000053", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000053", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000054", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000054", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000055", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000055", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000056", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000056", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000057", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000057", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000058", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000058", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000059", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000059", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000060", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000060", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000061", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000061", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000062", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000062", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000063", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000063", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000064", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000064", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000065", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000065", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000066", "linked": true, "ids": 1}
+{"run_id": "RUN-2ce6712bf912", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000066"}
+{"run_id": "RUN-34d4f02b1fb7", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000066"}
+{"event": "ticket_processed", "ticket": "TCK-000066", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000067", "linked": true, "ids": 1}
+{"run_id": "RUN-6c3a9950ef09", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000067"}
+{"run_id": "RUN-430c44a65985", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000067"}
+{"event": "ticket_processed", "ticket": "TCK-000067", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000068", "linked": true, "ids": 0}
+{"run_id": "RUN-8325acc6e115", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000068"}
+{"event": "ticket_processed", "ticket": "TCK-000068", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000069", "linked": true, "ids": 1}
+{"run_id": "RUN-c4316b0f4c3b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000069"}
+{"run_id": "RUN-80db96ca0c9b", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000069"}
+{"event": "ticket_processed", "ticket": "TCK-000069", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000070", "linked": true, "ids": 1}
+{"run_id": "RUN-a9f2582e6323", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000070"}
+{"run_id": "RUN-11c869a8d6de", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000070"}
+{"event": "ticket_processed", "ticket": "TCK-000070", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000071", "linked": false, "ids": 1}
+{"run_id": "RUN-3173a21b7f52", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000071"}
+{"event": "ticket_processed", "ticket": "TCK-000071", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000072", "linked": true, "ids": 1}
+{"run_id": "RUN-27d4a0c9b039", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000072"}
+{"run_id": "RUN-7570c8267773", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000072"}
+{"event": "ticket_processed", "ticket": "TCK-000072", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-a317ed0e48de", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 1, "status": "completed", "ticket": null}
+{"run_id": "RUN-8cdc2d3bddd9", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-fd8501fa0af7", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 1, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000073", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000073", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000074", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000074", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000075", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000075", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000076", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000076", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000077", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000077", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000078", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000078", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000079", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000079", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000080", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000080", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000081", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000081", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000082", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000082", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000083", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000083", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000084", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000084", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000085", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000085", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000086", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000086", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000087", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000087", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000088", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000088", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000089", "linked": true, "ids": 1}
+{"run_id": "RUN-00cd5af3aef0", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000089"}
+{"run_id": "RUN-7a510300694a", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000089"}
+{"event": "ticket_processed", "ticket": "TCK-000089", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000090", "linked": true, "ids": 1}
+{"run_id": "RUN-f7ea288b653b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000090"}
+{"run_id": "RUN-6fbb180bb23f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000090"}
+{"event": "ticket_processed", "ticket": "TCK-000090", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000091", "linked": true, "ids": 0}
+{"run_id": "RUN-a1bf1821135b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000091"}
+{"event": "ticket_processed", "ticket": "TCK-000091", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000092", "linked": true, "ids": 1}
+{"run_id": "RUN-4a53ac790199", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000092"}
+{"run_id": "RUN-8679eaa3f7f5", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000092"}
+{"event": "ticket_processed", "ticket": "TCK-000092", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000093", "linked": true, "ids": 1}
+{"run_id": "RUN-0efe6e90ef44", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000093"}
+{"run_id": "RUN-2bfb6b4e8711", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000093"}
+{"event": "ticket_processed", "ticket": "TCK-000093", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000094", "linked": false, "ids": 1}
+{"run_id": "RUN-5d07666eda6b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000094"}
+{"event": "ticket_processed", "ticket": "TCK-000094", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000095", "linked": true, "ids": 1}
+{"run_id": "RUN-50d265cdcc4f", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000095"}
+{"run_id": "RUN-43873e590e15", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000095"}
+{"event": "ticket_processed", "ticket": "TCK-000095", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-216c14e2d845", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-9c78e5a82773", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-9fd75d016e3b", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000096", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000096", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000097", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000097", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000098", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000098", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000099", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000099", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000100", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000100", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000101", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000101", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000102", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000102", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000103", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000103", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000104", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000104", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000105", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000105", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000106", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000106", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000107", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000107", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000108", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000108", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000109", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000109", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000110", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000110", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000111", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000111", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000112", "linked": true, "ids": 1}
+{"run_id": "RUN-6b5ac9b67b04", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000112"}
+{"run_id": "RUN-054711203ba9", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000112"}
+{"event": "ticket_processed", "ticket": "TCK-000112", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000113", "linked": true, "ids": 1}
+{"run_id": "RUN-6ca990d0dc7c", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000113"}
+{"run_id": "RUN-13c692efa925", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000113"}
+{"event": "ticket_processed", "ticket": "TCK-000113", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000114", "linked": true, "ids": 0}
+{"run_id": "RUN-d041c7d84009", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000114"}
+{"event": "ticket_processed", "ticket": "TCK-000114", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000115", "linked": true, "ids": 1}
+{"run_id": "RUN-75da90cc3fb3", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000115"}
+{"run_id": "RUN-c04d7f612d5f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000115"}
+{"event": "ticket_processed", "ticket": "TCK-000115", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000116", "linked": true, "ids": 1}
+{"run_id": "RUN-6963d7f1be87", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000116"}
+{"run_id": "RUN-8a8e118d30ad", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000116"}
+{"event": "ticket_processed", "ticket": "TCK-000116", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000117", "linked": false, "ids": 1}
+{"run_id": "RUN-b897c835e529", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000117"}
+{"event": "ticket_processed", "ticket": "TCK-000117", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000118", "linked": true, "ids": 1}
+{"run_id": "RUN-31dceeb0cc93", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000118"}
+{"run_id": "RUN-c31d8e4423ff", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000118"}
+{"event": "ticket_processed", "ticket": "TCK-000118", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-503052653e5b", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-5c49339d9dc5", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-d36fd8654801", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000119", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000119", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000120", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000120", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000121", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000121", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000122", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000122", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000123", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000123", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000124", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000124", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000125", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000125", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000126", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000126", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000127", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000127", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000128", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000128", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000129", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000129", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000130", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000130", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000131", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000131", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000132", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000132", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000133", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000133", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000134", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000134", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000135", "linked": true, "ids": 1}
+{"run_id": "RUN-000056647697", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000135"}
+{"run_id": "RUN-67d8261d5211", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000135"}
+{"event": "ticket_processed", "ticket": "TCK-000135", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000136", "linked": true, "ids": 1}
+{"run_id": "RUN-be2cd5e49502", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000136"}
+{"run_id": "RUN-adb39b315f50", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000136"}
+{"event": "ticket_processed", "ticket": "TCK-000136", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000137", "linked": true, "ids": 0}
+{"run_id": "RUN-73fc653400cd", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000137"}
+{"event": "ticket_processed", "ticket": "TCK-000137", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000138", "linked": true, "ids": 1}
+{"run_id": "RUN-8c09b3a97bcf", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000138"}
+{"run_id": "RUN-5ccab97ef94e", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000138"}
+{"event": "ticket_processed", "ticket": "TCK-000138", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000139", "linked": true, "ids": 1}
+{"run_id": "RUN-62b8581b4dd4", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000139"}
+{"run_id": "RUN-5e42b982c869", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000139"}
+{"event": "ticket_processed", "ticket": "TCK-000139", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000140", "linked": false, "ids": 1}
+{"run_id": "RUN-48b042412df9", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000140"}
+{"event": "ticket_processed", "ticket": "TCK-000140", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000141", "linked": true, "ids": 1}
+{"run_id": "RUN-c174b2cc0be9", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000141"}
+{"run_id": "RUN-7501cf9c14a7", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000141"}
+{"event": "ticket_processed", "ticket": "TCK-000141", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-d12681adf59f", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 631, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-3bbf63dcfe16", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-d78861c9c3c3", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-d5a5cd11e894", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-191152b8c702", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 1203, "output_tokens": 54, "latency_ms": 1, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-3a967fa59271", "task": "t", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": null}
+{"run_id": "RUN-f82eeb5a402c", "task": "t", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "output_blocked_privacy", "ticket": null}
+{"run_id": "RUN-82acbb7a3fec", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-93d29fe89bb2", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-c685f5b866d7", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 1203, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"run_id": "RUN-3da6e563d844", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"run_id": "RUN-6eea47851dbd", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 1422, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 0}
+{"run_id": "RUN-fd218907fefc", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"run_id": "RUN-5b29c2cedfe2", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"run_id": "RUN-cab673d16eea", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 642, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-8346c494ad72", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-4e07c1eb14a5", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 1023, "output_tokens": 53, "latency_ms": 1, "status": "completed", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": false, "ids": 1}
+{"run_id": "RUN-bc8590857152", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 1}
+{"run_id": "RUN-a848a26528e2", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"run_id": "RUN-3f4d689abb85", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 1157, "output_tokens": 54, "latency_ms": 1, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-d902be91239a", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-f614d6aa4a0c", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-c0f0bc8b07d1", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 1, "status": "completed", "ticket": null}
+{"run_id": "RUN-9a5c8e6843f2", "task": "t", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": null}
+{"run_id": "RUN-6e49d690681e", "task": "t", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "output_blocked_privacy", "ticket": null}
+{"run_id": "RUN-f87b6b5f8ae7", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": true, "ids": 0}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 6}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000002", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000004", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000004", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000005", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000005", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 1}
+{"run_id": "RUN-86a8ffb650a1", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000006"}
+{"run_id": "RUN-0ce16b722040", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000006"}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"run_id": "RUN-d2a2adca8be4", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000007"}
+{"run_id": "RUN-b26dd32e5734", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000007"}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"run_id": "RUN-8bb8a4faf904", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000008"}
+{"run_id": "RUN-8f15c30d7004", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000008"}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-f0cb6d92d07a", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-2429ce400db1", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000009"}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"run_id": "RUN-8d4dcee972a7", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-1a14ee190661", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-adbc92b5cf14", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 631, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-6eed3562fa1a", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-881f3bce447d", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 600, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 1}
+{"run_id": "RUN-cd1f2d3e4a50", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 16, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-d25d8eb03d2d", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"run_id": "RUN-143194982001", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-de74afcae840", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 494, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-d79057307918", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-5a64f8f6912f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": true, "ids": 1}
+{"run_id": "RUN-a7ff2c04a2c7", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"run_id": "RUN-259f6b926db8", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 1}
+{"run_id": "RUN-0a5c90c51ddf", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"run_id": "RUN-7226b8c7dfca", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 590, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000016", "linked": true, "ids": 1}
+{"run_id": "RUN-8bfa7d2436bb", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000016"}
+{"run_id": "RUN-ce4bbf2b07ad", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 485, "output_tokens": 48, "latency_ms": 0, "status": "completed", "ticket": "TCK-000016"}
+{"event": "ticket_processed", "ticket": "TCK-000016", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-63b714cb4e33", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-56d74d5db035", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-d32cddbd3799", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 600, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000016", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000017", "linked": true, "ids": 1}
+{"run_id": "RUN-bbe15bbff57f", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000017"}
+{"event": "ticket_processed", "ticket": "TCK-000017", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-a4d46bf7b1ee", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 619, "output_tokens": 54, "latency_ms": 1, "status": "completed", "ticket": "TCK-000017"}
+{"event": "ticket_processed", "ticket": "TCK-000017", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000018", "linked": true, "ids": 1}
+{"run_id": "RUN-13a2eaa5a502", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000018"}
+{"run_id": "RUN-22cb4b568a7c", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 601, "output_tokens": 53, "latency_ms": 1, "status": "completed", "ticket": "TCK-000018"}
+{"event": "ticket_processed", "ticket": "TCK-000018", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000019", "linked": true, "ids": 0}
+{"run_id": "RUN-7c7ffa5dd993", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000019"}
+{"event": "ticket_processed", "ticket": "TCK-000019", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000020", "linked": true, "ids": 1}
+{"run_id": "RUN-d7f087b3a7bc", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000020"}
+{"run_id": "RUN-cfb609200cce", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 499, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000020"}
+{"event": "ticket_processed", "ticket": "TCK-000020", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000021", "linked": true, "ids": 1}
+{"run_id": "RUN-902f17f320c3", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 2, "status": "completed", "ticket": "TCK-000021"}
+{"run_id": "RUN-d9a8ab9088d4", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000021"}
+{"event": "ticket_processed", "ticket": "TCK-000021", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000022", "linked": false, "ids": 1}
+{"run_id": "RUN-cafb6fcda64b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000022"}
+{"event": "ticket_processed", "ticket": "TCK-000022", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000023", "linked": true, "ids": 1}
+{"run_id": "RUN-41d2b7e5c81d", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000023"}
+{"run_id": "RUN-150770fd329b", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000023"}
+{"event": "ticket_processed", "ticket": "TCK-000023", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000018", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000019", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"run_id": "RUN-a5ce8ca0372f", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000020", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-5738ebb50b68", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000021", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-38ada524dad6", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000022", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000023", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000011", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000011", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000006", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000006", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000007", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000007", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000008", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000008", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000009", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000009", "recipient_role": "supervisor"}
+{"event": "reminder_sent", "ticket": "TCK-000010", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000010", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-afc1d7c978bb", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-3e55ed783e7b", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 619, "output_tokens": 54, "latency_ms": 1, "status": "completed", "ticket": "TCK-000009"}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"run_id": "RUN-c3f5120a050f", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"run_id": "RUN-8606092343cc", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 601, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 0}
+{"run_id": "RUN-465b18503cca", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"run_id": "RUN-cecbe54ac0cc", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"run_id": "RUN-f90ae446b4fd", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 499, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-1f96691be59e", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-2ffd7eb0a150", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 1, "status": "completed", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": false, "ids": 1}
+{"run_id": "RUN-732fd063274e", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 1}
+{"run_id": "RUN-5a22a38e40b8", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"run_id": "RUN-50bf693be415", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-b8b238448134", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-73d9c977f70d", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-907c507fa9bb", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-99cedeea90a9", "task": "t", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": null}
+{"run_id": "RUN-0ffb5fd96563", "task": "t", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "output_blocked_privacy", "ticket": null}
+{"run_id": "RUN-a490967ef962", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000024", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000024", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000025", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000025", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000026", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000026", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000027", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000027", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000028", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000028", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000029", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000029", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000030", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000030", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000031", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000031", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000032", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000032", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000033", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000033", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000034", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000034", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000035", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000035", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000036", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000036", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000037", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000037", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000038", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000038", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000039", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000039", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000040", "linked": true, "ids": 1}
+{"run_id": "RUN-0a6dede5d965", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000040"}
+{"event": "ticket_processed", "ticket": "TCK-000024", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-2f0d3fb9db9f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 619, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000040"}
+{"event": "ticket_processed", "ticket": "TCK-000040", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000041", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000025", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-1da16087ae2e", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000041"}
+{"run_id": "RUN-effeaa438485", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 601, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000041"}
+{"event": "ticket_processed", "ticket": "TCK-000041", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000042", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000026", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-981d216763af", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000042"}
+{"event": "ticket_processed", "ticket": "TCK-000042", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000043", "linked": true, "ids": 1}
+{"run_id": "RUN-527e69f6df85", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000043"}
+{"event": "ticket_processed", "ticket": "TCK-000027", "status": "PENDING_REVIEW", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-e2eeb8787fda", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 499, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000043"}
+{"event": "ticket_processed", "ticket": "TCK-000043", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000044", "linked": true, "ids": 1}
+{"run_id": "RUN-8dd92a95baf7", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000044"}
+{"run_id": "RUN-357fe694fed6", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000044"}
+{"event": "ticket_processed", "ticket": "TCK-000044", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000045", "linked": false, "ids": 1}
+{"run_id": "RUN-19fcf798d4ac", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000045"}
+{"event": "ticket_processed", "ticket": "TCK-000045", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000046", "linked": true, "ids": 1}
+{"run_id": "RUN-8a60fadf66d6", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000046"}
+{"run_id": "RUN-7b29d12dfdac", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000046"}
+{"event": "ticket_processed", "ticket": "TCK-000046", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-8a2aae9a2def", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-2405c7ced946", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-6cdd25466677", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 1, "status": "completed", "ticket": null}
+{"event": "ticket_processed", "ticket": "TCK-000028", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000029", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000030", "status": "PENDING_REVIEW", "intent": "status|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000031", "status": "PENDING_REVIEW", "intent": "status|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000032", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000033", "status": "MANUAL_REPLY_NEEDED", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000034", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000035", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000036", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000037", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000038", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000039", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000040", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000041", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000042", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000043", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000044", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000045", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000046", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000047", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000048", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000049", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000050", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000051", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000052", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000053", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000054", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000055", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000056", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000057", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000058", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000059", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000060", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000061", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000062", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000063", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000064", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000065", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000066", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000067", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000068", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000069", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000070", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000071", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000072", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000073", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000074", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000075", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000076", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000077", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000078", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000079", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000047", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000048", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000049", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000050", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000051", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000052", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000053", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000054", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000080", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000081", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000082", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000083", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000084", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000085", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000086", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000087", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000088", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000089", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000090", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000091", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000092", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000093", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000094", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000095", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000096", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000097", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000098", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000099", "linked": false, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000100", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000101", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000102", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000103", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000104", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000105", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000106", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000055", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000056", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000057", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000058", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000059", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000060", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000061", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000062", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000063", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000064", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000065", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000066", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000067", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000068", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000069", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000070", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000071", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000072", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000073", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000074", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000075", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000076", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000077", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000078", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000079", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000080", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000081", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000082", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000083", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000084", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000085", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000086", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000087", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000088", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000089", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000090", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000091", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000092", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000093", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000094", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000095", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000096", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000097", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000098", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000099", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000100", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000101", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000102", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000103", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000104", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_processed", "ticket": "TCK-000105", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_processed", "ticket": "TCK-000106", "status": "PENDING_REVIEW", "intent": "hold_reason|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"run_id": "RUN-347e1f28630a", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000107", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000107", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-f786fe4ed4b5", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": "TCK-000107"}
+{"run_id": "RUN-78477758d0e9", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "circuit_open", "ticket": "TCK-000107"}
+{"event": "ticket_processed", "ticket": "TCK-000107", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-477ef8912345", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-b7b5d10614e3", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 619, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"run_id": "RUN-8bc4da1527ef", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"run_id": "RUN-5fb1dd01847e", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 601, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 0}
+{"run_id": "RUN-56fd53654121", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"run_id": "RUN-571dd4419689", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"run_id": "RUN-a1519da1cc0e", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 499, "output_tokens": 59, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-e1c1aa2a3c1f", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-c[CHATID_REDACTED]fc", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": false, "ids": 1}
+{"run_id": "RUN-ad39049d799e", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 1}
+{"run_id": "RUN-3cfd3e041b8b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"run_id": "RUN-572a77fad16a", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-ccdf106248b2", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-9168cfc9c7df", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 1, "status": "completed", "ticket": null}
+{"run_id": "RUN-af61721b337f", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-6aaf22ef745e", "task": "t", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": null}
+{"run_id": "RUN-e9e534e1039e", "task": "t", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "output_blocked_privacy", "ticket": null}
+{"run_id": "RUN-62204b9e90a3", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}
+{"event": "ticket_created", "ticket": "TCK-000001", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000001", "status": "PENDING_REVIEW", "intent": "next_steps", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000001", "telegram_message_id": 2}
+{"event": "ticket_created", "ticket": "TCK-000002", "linked": true, "ids": 1}
+{"event": "ticket_created", "ticket": "TCK-000003", "linked": false, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000002", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "manual_handover"]}
+{"event": "ticket_processed", "ticket": "TCK-000003", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000004", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000004", "status": "PENDING_REVIEW", "intent": "dd_charges|not_found", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000005", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000005", "status": "MANUAL_REPLY_NEEDED", "intent": "other", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000006", "linked": true, "ids": 0}
+{"event": "ticket_processed", "ticket": "TCK-000006", "status": "MANUAL_REPLY_NEEDED", "intent": "status", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000007", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000007", "status": "PENDING_REVIEW", "intent": "dd_charges", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "operations"}
+{"event": "reminder_sent", "ticket": "TCK-000003", "recipient_role": "supervisor"}
+{"event": "ticket_created", "ticket": "TCK-000008", "linked": true, "ids": 1}
+{"event": "ticket_processed", "ticket": "TCK-000008", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "reply_sent", "ticket": "TCK-000008", "telegram_message_id": 10}
+{"event": "ticket_created", "ticket": "TCK-000009", "linked": true, "ids": 1}
+{"run_id": "RUN-7ea182df0f1b", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 19, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"run_id": "RUN-1137c0641477", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 619, "output_tokens": 54, "latency_ms": 0, "status": "completed", "ticket": "TCK-000009"}
+{"event": "ticket_processed", "ticket": "TCK-000009", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000010", "linked": true, "ids": 1}
+{"run_id": "RUN-476cdebad304", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 32, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000010"}
+{"run_id": "RUN-4c0b53ab4be5", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 601, "output_tokens": 53, "latency_ms": 1, "status": "completed", "ticket": "TCK-000010"}
+{"event": "ticket_processed", "ticket": "TCK-000010", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000011", "linked": true, "ids": 0}
+{"run_id": "RUN-c214936dca45", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 26, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000011"}
+{"event": "ticket_processed", "ticket": "TCK-000011", "status": "MANUAL_REPLY_NEEDED", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "manual_handover"]}
+{"event": "ticket_created", "ticket": "TCK-000012", "linked": true, "ids": 1}
+{"run_id": "RUN-574ba7f03af8", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 24, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000012"}
+{"run_id": "RUN-8863475fd567", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 499, "output_tokens": 59, "latency_ms": 1, "status": "completed", "ticket": "TCK-000012"}
+{"event": "ticket_processed", "ticket": "TCK-000012", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000013", "linked": true, "ids": 1}
+{"run_id": "RUN-0033f92b6001", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 21, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"run_id": "RUN-4d19a5d7e4fc", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 527, "output_tokens": 53, "latency_ms": 0, "status": "completed", "ticket": "TCK-000013"}
+{"event": "ticket_processed", "ticket": "TCK-000013", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"event": "ticket_created", "ticket": "TCK-000014", "linked": false, "ids": 1}
+{"run_id": "RUN-a5754444ee23", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 20, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000014"}
+{"event": "ticket_processed", "ticket": "TCK-000014", "status": "PENDING_REVIEW", "intent": "hold_reason|unlinked", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "generic_reply"]}
+{"event": "ticket_created", "ticket": "TCK-000015", "linked": true, "ids": 1}
+{"run_id": "RUN-db665c292adb", "task": "intent", "prompt_version": "intent_classification@1.0+guardrails@1.1", "model": "your-model-name", "input_tokens": 17, "output_tokens": 36, "latency_ms": 0, "status": "completed", "ticket": "TCK-000015"}
+{"run_id": "RUN-6900fe38162f", "task": "customer_reply", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 651, "output_tokens": 54, "latency_ms": 1, "status": "completed", "ticket": "TCK-000015"}
+{"event": "ticket_processed", "ticket": "TCK-000015", "status": "PENDING_REVIEW", "intent": "hold_reason", "trace": ["validate_input", "guard_input", "classify_intent", "resolve_shipment", "retrieve_evidence", "retrieve_procedures", "retrieve_cases", "assess_evidence", "generate_draft"]}
+{"run_id": "RUN-301ee5c2aa6f", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 657, "output_tokens": 35, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-dc34faf28d62", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 576, "output_tokens": 33, "latency_ms": 0, "status": "completed", "ticket": null}
+{"run_id": "RUN-c22bfac676c0", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 586, "output_tokens": 35, "latency_ms": 1, "status": "completed", "ticket": null}
+{"run_id": "RUN-deba14189a12", "task": "t", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "blocked_privacy", "ticket": null}
+{"run_id": "RUN-4b6e8987be0b", "task": "t", "prompt_version": "customer_reply@1.3+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "output_blocked_privacy", "ticket": null}
+{"run_id": "RUN-2658c0054569", "task": "procedures_qa", "prompt_version": "procedures_qa@1.2+guardrails@1.1", "model": "your-model-name", "input_tokens": 0, "output_tokens": 0, "latency_ms": 0, "status": "failed", "ticket": null}

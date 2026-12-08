@@ -1,0 +1,33 @@
+{
+  "mode": "estimated",
+  "prices_usd_per_1M": {
+    "input": 0.25,
+    "output": 2.0,
+    "embedding": 0.02
+  },
+  "per_task_avg_tokens": {
+    "intent": {
+      "input": 456,
+      "output": 190
+    },
+    "customer_reply": {
+      "input": 1116,
+      "output": 410
+    },
+    "procedures_qa": {
+      "input": 1121,
+      "output": 370
+    }
+  },
+  "cost_per_customer_message_usd": 0.001593,
+  "cost_per_staff_question_usd": 0.001021,
+  "cost_per_shipment_investigation_usd": 0.0,
+  "one_off_index_build_hosted_embeddings_usd": 0.0018,
+  "volume_assumption": {
+    "customer_messages_per_day": 120,
+    "staff_questions_per_day": 80
+  },
+  "cost_per_day_usd": 0.2728,
+  "cost_per_day_myr": 1.146,
+  "cost_per_month_usd_22_working_days": 6.0
+}

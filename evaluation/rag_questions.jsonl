@@ -1,0 +1,28 @@
+{"id": "R01", "q": "When must we escalate a pending import permit to the supervisor?", "relevant": [["SOP-IMP-04", "7"]]}
+{"id": "R02", "q": "What documents should the customer provide for a customs valuation query?", "relevant": [["SOP-IMP-02", "4"]]}
+{"id": "R03", "q": "Is a 0.5 percent gross weight difference between the B/L and packing list a mismatch?", "relevant": [["SOP-IMP-07", "2"]]}
+{"id": "R04", "q": "Who pays demurrage during a customs physical examination?", "relevant": [["SOP-IMP-03", "5"], ["POL-01", "3"]]}
+{"id": "R05", "q": "Can the company advance import duty for a customer?", "relevant": [["SOP-IMP-05", "3"], ["SOP-IMP-05", "7"]]}
+{"id": "R06", "q": "What do we tell a customer whose delivery order is held by the shipping line?", "relevant": [["SOP-IMP-06", "6"]]}
+{"id": "R07", "q": "Does a vessel delay create demurrage charges?", "relevant": [["SOP-IMP-08", "6"], ["SOP-IMP-08", "3"]]}
+{"id": "R08", "q": "How long do we have to send a D&D waiver request to the carrier?", "relevant": [["POL-01", "4"]]}
+{"id": "R09", "q": "How fast must a disputed D&D invoice be acknowledged?", "relevant": [["POL-01", "5"]]}
+{"id": "R10", "q": "The customer's warehouse is full and they want us to hold delivery - what should we do?", "relevant": [["SOP-IMP-09", "3"]]}
+{"id": "R11", "q": "Our booked haulier failed to collect twice, what now?", "relevant": [["SOP-IMP-09", "8"], ["SOP-IMP-09", "4"]]}
+{"id": "R12", "q": "How long before the cut-off must the VGM be filed?", "relevant": [["SOP-EXP-01", "4"]]}
+{"id": "R13", "q": "The carrier rolled our export booking, who pays the storage?", "relevant": [["SOP-EXP-03", "6"], ["POL-01", "3"]]}
+{"id": "R14", "q": "The depot has no empty containers, what should operations do?", "relevant": [["SOP-EXP-03", "4"]]}
+{"id": "R15", "q": "How quickly must we answer a K2 query?", "relevant": [["SOP-EXP-02", "3"]]}
+{"id": "R16", "q": "Which approval is needed to export frozen fish?", "relevant": [["GDE-01", "4"]]}
+{"id": "R17", "q": "What is the daily rate for a 40ft Tanjung Marine box after the first tier?", "relevant": [["TAR-01", "3"]]}
+{"id": "R18", "q": "What is the import free time for Orchid Container Line?", "relevant": [["TAR-01", "2"]]}
+{"id": "R19", "q": "Can I give shipment details to a Telegram chat that is not linked to the customer?", "relevant": [["POL-02", "1"]]}
+{"id": "R20", "q": "How long can a drafted reply wait before reminders are sent?", "relevant": [["POL-02", "4"]]}
+{"id": "R21", "q": "Kastam tanya kod HS, dokumen apa perlu dari pelanggan?", "relevant": [["SOP-IMP-01", "4"]]}
+{"id": "R22", "q": "Siapa tanggung caj D&D kalau permit belum lulus?", "relevant": [["SOP-IMP-04", "5"], ["POL-01", "3"]]}
+{"id": "R23", "q": "What should we do when customs asks about the product's use or composition?", "relevant": [["SOP-IMP-01", "3"]]}
+{"id": "R24", "q": "Customs selected the box for scanning with unstuffing - what do we tell the customer?", "relevant": [["SOP-IMP-03", "6"]]}
+{"id": "R25", "q": "Should we wait for the amended document before telling the customer about a mismatch?", "relevant": [["SOP-IMP-07", "6"], ["SOP-IMP-07", "3"]], "superseded_trap": ["SOP-IMP-07", "2"]}
+{"id": "R26", "q": "What was the Pelican Shipping import free time under the tariff terms?", "relevant": [["TAR-01", "2"]], "superseded_trap": ["TAR-01", "2"]}
+{"id": "R27", "q": "What is the company's annual leave entitlement?", "relevant": [], "expect_no_match": true}
+{"id": "R28", "q": "How do I renew my driving licence?", "relevant": [], "expect_no_match": true}

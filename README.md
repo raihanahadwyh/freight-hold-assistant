@@ -1,8 +1,8 @@
 # Freight Hold Assistant
 
-Evidence-based answers to "why is my container held / why was I charged D&D?" for Selat Bestari Logistics (fictional, Port Klang), with a privacy gateway in front of every AI step and a person approving every customer reply.
+Freight Hold Assistant helps a freight forwarder's operations team answer customers who ask why their container is held or why they were charged detention and demurrage (D&D). It gathers the evidence from shipment records, e-mails and scanned documents, works out the most likely cause, calculates the D&D charges in code, and drafts a reply that cites the company's own procedures. A staff member checks and approves every reply before it is sent to the customer on Telegram, and personal data is masked before any AI step. It's built on fictional data for Selat Bestari Logistics, a made-up forwarder in Port Klang.
 
-- Author: **[Your Full Name]**
+- Author: **Raihanah Adawiyah binti S**
 - Capstone 2 - AI Engineering - Individual project - Licence: MIT
 
 ## Problem

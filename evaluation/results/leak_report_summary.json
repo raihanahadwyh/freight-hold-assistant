@@ -1,14 +1,14 @@
 {
   "test_run": "privacy-leak-test",
   "ground_truth_values": {
-    "PERSON": 177,
-    "PHONE": 1234,
+    "PERSON": 164,
+    "PHONE": 1201,
     "EMAIL": 181,
-    "ADDRESS": 113,
+    "ADDRESS": 100,
     "NRIC": 38,
-    "CHATID": 23,
-    "VEHICLE": 33,
-    "BANK": 84
+    "CHATID": 22,
+    "VEHICLE": 35,
+    "BANK": 83
   },
   "areas": {
     "model_request_payloads": {
@@ -53,24 +53,24 @@
       "status": "passed"
     },
     "ticket_messages": {
-      "items_tested": 47,
+      "items_tested": 23,
       "leaks": {},
       "status": "passed"
     },
     "drafts_outputs": {
-      "items_tested": 59,
+      "items_tested": 16,
       "leaks": {},
       "status": "passed"
     },
     "application_logs": {
-      "items_tested": 1139,
+      "items_tested": 1495,
       "leaks": {},
       "status": "passed"
     }
   },
   "image_tests": {
-    "id_card_pages": 24,
-    "withheld_text": 24,
+    "id_card_pages": 23,
+    "withheld_text": 23,
     "images_sent_to_model": 0
   },
   "model_calls_recorded": 15,

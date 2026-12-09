@@ -49,6 +49,15 @@ def _resolve_text(db: Session, msg: OutboxMessage) -> str:
     return text
 
 
+def _give_up(t: Ticket, m: OutboxMessage) -> None:
+    """Sending failed for good: hand the ticket back to staff and say why (no chat id is logged)."""
+    m.status = "DEAD"
+    if t.status == "APPROVED":
+        transition(t, "MANUAL_REPLY_NEEDED")
+    log.info(f"reply for {t.ref} not sent: {m.last_error}")
+    masked_run_log({"event": "reply_failed", "ticket": t.ref, "error": (m.last_error or "")[:120]})
+
+
 def deliver_pending(db: Session, client: TelegramClient | None = None, limit: int = 20) -> dict:
     client = client or TelegramClient()
     stats = {"sent": 0, "retry": 0, "unknown": 0, "dead": 0}
@@ -81,10 +90,11 @@ def deliver_pending(db: Session, client: TelegramClient | None = None, limit: in
                 m.next_attempt_at = _now() + timedelta(seconds=e.retry_after or min(300, 2 ** m.attempts))
                 stats["retry"] += 1
             else:
-                m.status = "DEAD"
+                _give_up(t, m)
                 stats["dead"] += 1
         except ValueError as e:
-            m.status, m.last_error = "DEAD", str(e)[:300]
+            m.last_error = str(e)[:300]
+            _give_up(t, m)
             stats["dead"] += 1
         db.commit()
     return stats

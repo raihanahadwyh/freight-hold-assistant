@@ -1,8 +1,8 @@
 {
   "settings": {
-    "llm_provider": "offline",
-    "llm_model": "your-model-name",
-    "embedding": "local-lsa-256",
+    "llm_provider": "openai_compatible",
+    "llm_model": "gpt-6-luna",
+    "embedding": "text-embedding-3-small",
     "scenario_today": "2026-11-20"
   },
   "shipments": {
@@ -447,19 +447,21 @@
       ]
     },
     "confirmed_or_possible": {
-      "tp": 5,
+      "tp": 4,
       "fp": 4,
-      "fn": 0,
-      "precision": 0.556,
-      "recall": 1.0,
-      "f1": 0.714,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.8,
+      "f1": 0.615,
       "false_positive_jobs": [
         "IM260010",
         "IM260012",
         "IM260036",
         "IM260038"
       ],
-      "missed_jobs": []
+      "missed_jobs": [
+        "IM260065"
+      ]
     },
     "jobs_evaluated": 66,
     "truth_positive_jobs": 5
@@ -473,32 +475,32 @@
       "superseded_or_wrong_collection_hits": 0
     },
     "vector": {
-      "recall@5": 0.808,
-      "precision@5": 0.2,
-      "mrr": 0.721,
-      "ndcg@5": 0.724,
+      "recall@5": 0.865,
+      "precision@5": 0.208,
+      "mrr": 0.872,
+      "ndcg@5": 0.847,
       "superseded_or_wrong_collection_hits": 0
     },
     "hybrid": {
-      "recall@5": 0.923,
-      "precision@5": 0.231,
-      "mrr": 0.722,
-      "ndcg@5": 0.758,
+      "recall@5": 0.904,
+      "precision@5": 0.223,
+      "mrr": 0.779,
+      "ndcg@5": 0.792,
       "superseded_or_wrong_collection_hits": 0
     },
     "hybrid_rerank": {
-      "recall@5": 0.962,
-      "precision@5": 0.246,
-      "mrr": 0.814,
-      "ndcg@5": 0.836,
+      "recall@5": 0.923,
+      "precision@5": 0.231,
+      "mrr": 0.859,
+      "ndcg@5": 0.85,
       "superseded_or_wrong_collection_hits": 0
     },
     "answers": {
       "questions": 28,
       "no_match_correct": 28,
-      "citations": 65,
-      "citations_in_relevant_sections": 37,
-      "citation_precision": 0.569,
+      "citations": 61,
+      "citations_in_relevant_sections": 40,
+      "citation_precision": 0.656,
       "superseded_citations": 0,
       "rows": [
         {
@@ -543,7 +545,7 @@
           "expected_no_match": false,
           "first_citation": [
             "SOP-IMP-05",
-            "3.1"
+            "7.1"
           ]
         },
         {
@@ -606,7 +608,7 @@
           "expected_no_match": false,
           "first_citation": [
             "SOP-EXP-01",
-            "3.1"
+            "4.1"
           ]
         },
         {
@@ -686,7 +688,7 @@
           "no_match": false,
           "expected_no_match": false,
           "first_citation": [
-            "SOP-IMP-02",
+            "SOP-IMP-01",
             "4.1"
           ]
         },
@@ -908,63 +910,63 @@
     "total_leaks": 0,
     "model_calls_checked": 15,
     "image_tests": {
-      "id_card_pages": 24,
-      "withheld_text": 24,
+      "id_card_pages": 23,
+      "withheld_text": 23,
       "images_sent_to_model": 0
     }
   },
   "latency_ms": {
     "investigate_ms": {
-      "median": 3.0,
-      "p95": 3.8,
+      "median": 3.1,
+      "p95": 4.5,
       "n": 30
     },
     "retrieval_keyword_ms": {
-      "median": 5.0,
-      "p95": 12.1,
+      "median": 7.6,
+      "p95": 12.5,
       "n": 26
     },
     "retrieval_vector_ms": {
-      "median": 13.4,
-      "p95": 20.9,
+      "median": 453.1,
+      "p95": 789.8,
       "n": 26
     },
     "retrieval_hybrid_ms": {
-      "median": 19.7,
-      "p95": 23.2,
+      "median": 458.9,
+      "p95": 510.9,
       "n": 26
     },
     "retrieval_hybrid_rerank_ms": {
-      "median": 19.2,
-      "p95": 23.0,
+      "median": 458.3,
+      "p95": 702.4,
       "n": 26
     },
     "rag_answer_ms": {
-      "median": 58.6,
-      "p95": 78.1,
+      "median": 945.4,
+      "p95": 1167.7,
       "n": 28
     },
     "agent_ms": {
-      "median": 36.2,
-      "p95": 197.6,
+      "median": 271.8,
+      "p95": 625.3,
       "n": 16
     }
   },
   "model_usage": {
     "procedures_qa": {
-      "calls": 9,
-      "input_tokens": 5471,
-      "output_tokens": 309
-    },
-    "customer_reply": {
-      "calls": 15,
-      "input_tokens": 8541,
-      "output_tokens": 813
+      "calls": 29,
+      "input_tokens": 1830,
+      "output_tokens": 103
     },
     "intent": {
-      "calls": 19,
-      "input_tokens": 414,
-      "output_tokens": 684
+      "calls": 23,
+      "input_tokens": 159,
+      "output_tokens": 252
+    },
+    "customer_reply": {
+      "calls": 13,
+      "input_tokens": 2897,
+      "output_tokens": 273
     }
   }
 }

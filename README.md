@@ -28,7 +28,8 @@ Customers and sales staff ask on chat why a container is held, delayed or not sh
 
 ## Demo video
 <!-- Upload your MP4 to this repository README (drag & drop in the GitHub editor) and paste the link on the next line. Script: docs/demo_video_script.md -->
-_video link here_
+
+https://github.com/user-attachments/assets/9ad604df-3bf8-46e7-aff1-05c8264c757f
 
 ## Architecture
 ```mermaid
